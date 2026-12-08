@@ -1,4 +1,3 @@
-
 ### Commands:
     - Ctrl+Shift+P open python terminal
     - pip install streamlit
