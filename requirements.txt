@@ -1,8 +1,11 @@
 openai
 langchain
 langchain_community
-gradio 
+streamlit
+gradio
 pypdf
-weaviate-client 
-sentence-transformers  
 PyPDF2
+weaviate-client
+sentence-transformers
+transformers
+requests

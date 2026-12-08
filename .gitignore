@@ -1,3 +1,5 @@
 scrapped/
 summarized/
 __pycache__
+
+.env

@@ -2,6 +2,7 @@ import weaviate
 from langchain_community.embeddings import HuggingFaceEmbeddings
 import json
 import weaviate.classes.config as wc
+from config import CLUSTER_URL, WEAVIATE_AUTH_KEY
 embeddings = HuggingFaceEmbeddings()
 def get_metadata():
     with open('split/split_papers_6.json', 'r') as f:
@@ -11,9 +12,9 @@ def generate_embeddings(string):
     embed = embeddings.embed_query(string)
     return embed
 client = weaviate.connect_to_wcs(
-    cluster_url='https://genai-project-79dbyswn.weaviate.network',  # Replace with your WCS URL
-    auth_credentials=weaviate.auth.AuthApiKey("hMbfwskImMEhtIZPwBsEqTCHfnN3TaAsIcaq"),
-    skip_init_checks=True  # Replace with your WCS key
+    cluster_url=CLUSTER_URL,
+    auth_credentials=weaviate.auth.AuthApiKey(WEAVIATE_AUTH_KEY),
+    skip_init_checks=True
     )  # Use this context manager to ensure the connection is closed
 print('is_ready:', client.is_ready())
 # if client.collections.exists("arxiv"):
