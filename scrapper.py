@@ -60,6 +60,7 @@ def trim_to_max_tokens(content):
 
 
 def call_scrapper(papers):
+    os.makedirs("scrapped", exist_ok=True)
     scrapped_papers = [] 
     for i,paper in enumerate(papers):
         pap = paper['paper']

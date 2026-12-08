@@ -9,6 +9,7 @@ openai.api_key = OPEN_AI_KEY
 
 def call_summarizer(scrapped_papers):
     summarized_papers = []
+    os.makedirs("summarized", exist_ok=True)
     # ADDED TO AVOID OVERUSE OF API
     scrapped_papers = scrapped_papers[:len(scrapped_papers)]
     for i,scrapped_paper in enumerate(scrapped_papers):

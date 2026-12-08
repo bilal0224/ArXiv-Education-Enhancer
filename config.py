@@ -1,8 +1,11 @@
-CLUSTER_URL = "https://genai-project-79dbyswn.weaviate.network"
-WEAVIATE_AUTH_KEY = "hMbfwskImMEhtIZPwBsEqTCHfnN3TaAsIcaq"
-HUGGINGFACEHUB_API_TOKEN = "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"
-OPEN_AI_KEY = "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"
+import os
 
+# Credentials are read from environment variables (see .env.example).
+# Never commit real keys to this file.
+CLUSTER_URL = os.getenv("WEAVIATE_CLUSTER_URL", "")
+WEAVIATE_AUTH_KEY = os.getenv("WEAVIATE_AUTH_KEY", "")
+HUGGINGFACEHUB_API_TOKEN = os.getenv("HUGGINGFACEHUB_API_TOKEN", "")
+OPEN_AI_KEY = os.getenv("OPENAI_API_KEY", "")
 
 PICK_PAPERS_TO_SCRAP = 2
 # to avoid API overuse errors:

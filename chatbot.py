@@ -32,15 +32,8 @@ def init_messages() -> None:
 
 #
 def get_answer(user_query):  
-  # Call Query.py here
-  # print(type(user_query))
-  # TODO:
-  # uncomment this to get what user enters
-  user_query =  'Coefficents of probit regression dont have a straight forward representation'  
-
 
   print("\n\n---------------------------------------------------------PROCESSING QUERY------------------------------------------------------------------\n\n")
-  print("USER QUERY: ", user_query)
 
   print("\n\n---------------------------------------------------------EXTRACTING PAPERS-----------------------------------------------------------------\n\n")
   papers, refs = paper_extractor.call_extractor(user_query)
